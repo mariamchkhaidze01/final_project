@@ -1,0 +1,30 @@
+{
+  "invalidPasswordUser": {
+    "email": "testuser995@gmail.com",
+    "incorrectPassword": "Test4",
+    "passwordConfirm": "Test4"
+  },
+  "log_in": {
+    "email": "testuser4@gmail.com",
+    "password": "Test123"
+  },
+  "registration": {
+    "name": "Tester",
+    "phone": "+995 568 124 124",
+    "id": "345678933"
+  },
+
+ "cart" :{ 
+"product_name" : "RODY3 SA CAGE MINI BANANA"
+
+},
+"checkout" : {
+"city" : "თბილისი",
+"address" :"Tsereteli"
+},
+"home_page": {
+  "logo":"Flexi"
+},
+"personal_name" : "tester100"
+
+}
